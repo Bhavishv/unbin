@@ -196,10 +196,17 @@ unbin/
 │   ├── workers/
 │   └── tests/
 ├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── DECISIONS.md
+│   ├── PROJECT_CONTEXT.md
+│   ├── PROGRESS.md
+│   ├── RECOVERY_LIMITATIONS.md
+│   ├── ROADMAP.md
+│   ├── SECURITY.md
+│   └── TESTING.md
 ├── .gitignore
 ├── README.md
-├── SECURITY.md
-└── CONTRIBUTING.md
+└── AGENTS.md
 ```
 
 Only files actually committed to the repository should be considered available. Runtime storage is intentionally excluded from version control.
@@ -277,7 +284,7 @@ Do not publish exploit details, private files, or credentials in public issues. 
 
 ## License
 
-The license has not yet been finalized. Refer to the repository's `LICENSE` file once one is adopted. Until then, no open-source license is granted by this README.
+Unbin is licensed under the [Apache License 2.0](LICENSE).
 
 ---
 

@@ -1,0 +1,86 @@
+# Python and test tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Frontend builds and test artifacts
+node_modules/
+.next/
+out/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+
+# Runtime data and recovery outputs
+storage/
+private/
+recovered/
+reports/private/
+tmp/
+temp/
+*.tmp
+*.part
+
+# Binary, encrypted, key, database, archive and log artifacts
+*.bin
+*.crypt12
+*.crypt14
+*.crypt15
+*.key
+*.pem
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+*.log
+
+# Personal media (licensed or synthetic fixtures under backend/tests/fixtures are re-included below)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.heic
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
+*.pdf
+*.doc
+*.docx
+
+# Explicit credential formats
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secret
+*.credentials
+
+# Licensed or synthetic test fixtures
+!backend/tests/fixtures/
+!backend/tests/fixtures/**
+
+# Desktop files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Private project documentation and AI agent context
+/AGENTS.md
+/docs/
